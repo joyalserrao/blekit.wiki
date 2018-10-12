@@ -2,12 +2,7 @@ Welcome to the blekit wiki!
 
 // Only 4 delegate nee to use 
 
-@objc protocol BLEDelegate {
     func bleDidUpdateState(state: String?)
     func bleDidConnectToPeripheral()
     func bleDidDisconenctFromPeripheral()
     func bleDidReceiveData(data: Data?)
-}
-
-
-
